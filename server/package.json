@@ -1,0 +1,30 @@
+{
+  "name": "hackradar-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "pipeline": "node src/pipeline/run.js",
+    "enrich": "node src/pipeline/enrich.js",
+    "seed": "node src/pipeline/seed.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "hackradar-mern": "file:..",
+    "js-yaml": "^4.1.0",
+    "mongoose": "^8.9.0",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.9.16",
+    "robots-parser": "^3.0.1"
+  },
+  "devDependencies": {
+    "vitest": "^3.0.5"
+  }
+}
